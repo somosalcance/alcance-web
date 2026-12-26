@@ -8,7 +8,7 @@
 
 ## Qué es este proyecto
 
-- **Alcance**: landing de una sola página para una empresa que crea webs, turnos online y respuestas automáticas para consultorios odontológicos de Salta, Argentina.
+- **Alcance**: landing de una sola página para el proyecto unipersonal de Álvaro Condorí, que crea webs, turnos online y respuestas automáticas para consultorios odontológicos de Salta, Argentina.
 - **Objetivo**: que el visitante haga la autoevaluación o escriba por Instagram.
   - Autoevaluación: `https://agcondori95.github.io/alcance-autoevaluacion/`
   - Instagram: `https://ig.me/m/somosalcance.web`
@@ -28,12 +28,12 @@
 - **Alojamiento**: GitHub Pages.
 - **Sin dominio propio por ahora**: `basePath: "/alcance-web"`. `robots.txt` no tiene efecto porque no queda en la raíz del host. Para pasar a un dominio se cambian dos constantes de `src/lib/site.ts`.
 - **Dueña del repositorio**: la organización de GitHub `somosalcance`.
+- **Voz**: primera persona del singular. Alcance es solo de Álvaro; no se menciona ningún equipo.
+- **Textos**: los de `src/content/` reemplazan a los del mockup.
 
 ## Decisiones abiertas
 
 No asumir ninguna. Preguntar cuando la pieza la necesite.
-
-- Los `[COMPLETAR: …]` del mockup.
 
 ## Fidelidad al mockup
 

@@ -1,5 +1,4 @@
 import { Disclosure } from "@/components/Disclosure";
-import { PendingText } from "@/components/PendingText";
 import { faq } from "@/content/page";
 
 export function Faq() {
@@ -14,9 +13,7 @@ export function Faq() {
               className="border-t border-line last:border-b"
               summary={question}
             >
-              <p className="max-w-2xl pb-[1.4rem] text-muted">
-                <PendingText>{answer}</PendingText>
-              </p>
+              <p className="max-w-2xl pb-[1.4rem] text-muted">{answer}</p>
             </Disclosure>
           ))}
         </div>

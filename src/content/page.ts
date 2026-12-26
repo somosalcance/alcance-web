@@ -23,15 +23,15 @@ export const header = {
   menuLabel: "Secciones",
   menu: [
     { href: "#servicios", label: "Servicios" },
-    { href: "#como-trabajamos", label: "Cómo trabajamos" },
-    { href: "#quienes-somos", label: "Quiénes somos" },
+    { href: "#como-trabajo", label: "Cómo trabajo" },
+    { href: "#quien-soy", label: "Quién soy" },
     { href: "#preguntas", label: "Preguntas" },
   ],
 };
 
 export const hero = {
   title: "Tu consultorio responde aunque estés atendiendo.",
-  lead: "Alcance crea webs, turnos online y respuestas automáticas para consultorios odontológicos de Salta.",
+  lead: "En Alcance creo webs, turnos online y respuestas automáticas para consultorios odontológicos de Salta.",
   chat: {
     question: "¿Tienen turno el jueves?",
     answer: "Sí, a las 9:45 o a las 16:45.",
@@ -72,28 +72,23 @@ export const problem = {
 };
 
 export const method = {
-  title: "Cómo trabajamos",
+  title: "Cómo trabajo",
   steps: [
-    { title: "Nos contás", text: "Hacés la autoevaluación o nos escribís." },
+    { title: "Me contás", text: "Hacés la autoevaluación o me escribís." },
     {
-      title: "Te proponemos",
+      title: "Te propongo",
       text: "Por escrito: qué incluye, cuánto cuesta y cuánto tarda.",
     },
-    { title: "Lo armamos", text: "Nada se publica sin tu aprobación." },
-    {
-      title: "Arranca",
-      text: "Te mostramos cómo usarlo. [COMPLETAR: soporte posterior]",
-    },
+    { title: "Lo armo", text: "Nada se publica sin tu aprobación." },
+    { title: "Arranca", text: "Te muestro cómo usarlo." },
   ],
 };
 
 export const about = {
-  title: "Quiénes somos",
-  photo: "[COMPLETAR: foto del equipo]",
+  title: "Quién soy",
   paragraphs: [
-    "[COMPLETAR: nombres y qué hace cada uno]",
-    "[COMPLETAR: por qué trabajan con consultorios odontológicos]",
-    "Trabajamos en Salta, Argentina.",
+    "Soy Álvaro Condorí, desarrollador web de Salta. Alcance es mi proyecto: armo webs, turnos online y respuestas automáticas para consultorios odontológicos.",
+    "Revisé 19 consultorios de Salta en Google Maps en diciembre de 2026, y 13 no mostraban web propia en su ficha. Quiero ayudar a que ningún paciente quede sin respuesta.",
   ],
 };
 
@@ -103,12 +98,12 @@ export const faq = {
     {
       question: "¿Cuánto cuesta?",
       answer:
-        "Depende de los servicios que elijas. Vas a tener el precio por escrito antes de decidir. [COMPLETAR: precios o forma de pago]",
+        "Depende de los servicios que elijas. Vas a tener el precio por escrito antes de decidir.",
     },
     {
       question: "¿Cuánto tarda?",
       answer:
-        "El plazo figura en la propuesta y depende también de cuándo nos pases los datos. [COMPLETAR: plazo de cada servicio]",
+        "El plazo figura en la propuesta y depende también de cuándo me pases los datos.",
     },
     {
       question: "¿Reemplaza a mi secretaria?",
@@ -118,7 +113,7 @@ export const faq = {
     {
       question: "¿Qué pasa con los datos de los pacientes?",
       answer:
-        "Para reservar se piden solo los datos necesarios, y las respuestas automáticas no piden información clínica. [COMPLETAR: dónde se guardan, quién accede y por cuánto tiempo]",
+        "Los turnos se gestionan en la cuenta de tu consultorio. Se piden solo los datos necesarios para el turno, sin información clínica. Los ven las personas que vos autorices, y vos decidís cuándo borrarlos. Accedo solo para configurar o dar soporte, con tu permiso.",
     },
   ],
 };

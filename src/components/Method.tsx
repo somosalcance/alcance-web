@@ -1,9 +1,8 @@
-import { PendingText } from "@/components/PendingText";
 import { method } from "@/content/page";
 
 export function Method() {
   return (
-    <section id="como-trabajamos" className="px-gutter py-section">
+    <section id="como-trabajo" className="px-gutter py-section">
       <div className="mx-auto max-w-page">
         <h2 className="mb-heading text-title">{method.title}</h2>
         <ol className="grid border-t border-night lg:grid-cols-4">
@@ -19,9 +18,7 @@ export function Method() {
                 {index + 1}
               </span>
               <h3 className="text-subtitle">{title}</h3>
-              <p className="mt-[0.4rem] text-muted">
-                <PendingText>{text}</PendingText>
-              </p>
+              <p className="mt-[0.4rem] text-muted">{text}</p>
             </li>
           ))}
         </ol>

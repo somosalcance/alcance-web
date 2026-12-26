@@ -11,10 +11,10 @@ export interface Service {
 export const servicesHeading = "Servicios";
 
 export const serviceDetails = {
-  toggle: "Qué incluye, qué no y qué necesitamos",
+  toggle: "Qué incluye, qué no y qué necesito",
   included: "Incluye",
   excluded: "No incluye",
-  needed: "Necesitamos de vos",
+  needed: "Necesito de vos",
 };
 
 export const webService: Service = {
@@ -28,12 +28,7 @@ export const webService: Service = {
     "Diseño para celular y computadora",
     "Revisión de tu ficha de Google",
   ],
-  excluded: [
-    "Publicidad paga",
-    "Manejo de redes sociales",
-    "Sesión de fotos",
-    "[COMPLETAR: quién paga dominio y alojamiento]",
-  ],
+  excluded: ["Publicidad paga", "Manejo de redes sociales", "Sesión de fotos"],
   needed: [
     "Datos y horarios al día",
     "Lista de tratamientos",
@@ -54,11 +49,7 @@ export const bookingService: Service = {
     "Recordatorio antes del turno",
     "Cancelación que libera el horario",
   ],
-  excluded: [
-    "Historia clínica",
-    "Cobro de consultas",
-    "[COMPLETAR: conexión con otros sistemas]",
-  ],
+  excluded: ["Historia clínica", "Cobro de consultas"],
   needed: [
     "Días y horarios de cada profesional",
     "Duración de cada consulta",
@@ -73,7 +64,7 @@ export const repliesService: Service = {
     "Lo que se repite se contesta solo, con textos que vos aprobás. Lo demás pasa a una persona.",
   demoLabel: "Ejemplo: conversación inventada",
   included: [
-    "Respuestas sobre horarios, dirección y tratamientos",
+    "Respuestas en Instagram sobre horarios, dirección y tratamientos",
     "Enlace para reservar, si usás turnos online",
     "Aviso cuando tiene que contestar una persona",
   ],
@@ -86,7 +77,7 @@ export const repliesService: Service = {
     "Las preguntas que más te hacen",
     "Tu aprobación de cada respuesta",
     "Una persona que siga las conversaciones",
-    "[COMPLETAR: canales y accesos]",
+    "Tu autorización para el acceso a Instagram, que se define con cada consultorio. Nunca pido contraseñas por chat.",
   ],
 };
 

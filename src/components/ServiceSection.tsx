@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 
 import { Disclosure } from "@/components/Disclosure";
-import { PendingText } from "@/components/PendingText";
 import { serviceDetails, type Service } from "@/content/services";
 
 const tones = {
@@ -93,7 +92,7 @@ function DetailList({ title, items }: { title: string; items: string[] }) {
       <ul>
         {items.map((item) => (
           <li key={item} className="py-[0.4rem] leading-[1.45]">
-            <PendingText>{item}</PendingText>
+            {item}
           </li>
         ))}
       </ul>
