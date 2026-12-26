@@ -1,19 +1,8 @@
 import { expect, test } from "@playwright/test";
 
-import { absoluteUrl } from "@/lib/site";
+import { openSite } from "./openSite";
 
-// Serves the export from out/ at its real address, without touching the network. Run the build first.
-test.beforeEach(async ({ page }) => {
-  await page.route("**/*", (route) => {
-    const { href } = new URL(route.request().url());
-    if (!href.startsWith(absoluteUrl())) return route.abort();
-    const { pathname } = new URL(href.replace(absoluteUrl(), "http://out/"));
-    return route.fulfill({
-      path: `out${pathname.endsWith("/") ? `${pathname}index.html` : pathname}`,
-    });
-  });
-  await page.goto(absoluteUrl());
-});
+test.beforeEach(({ page }) => openSite(page));
 
 test("the booking demo works with the keyboard and resets when the choice changes", async ({
   page,
