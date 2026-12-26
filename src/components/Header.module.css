@@ -1,0 +1,59 @@
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 9;
+  background: var(--white);
+  color: var(--night);
+  padding: 0.75rem 1rem;
+}
+
+.skip:focus {
+  top: 1rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.1rem var(--gutter);
+  position: relative;
+  z-index: 3;
+}
+
+.header > * {
+  min-height: 2.75rem;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 8.637rem;
+  height: 2.1rem;
+}
+
+.menu {
+  display: flex;
+  gap: 2rem;
+}
+
+.menu a {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.menu a:hover {
+  color: var(--blue);
+}
+
+/* Small screens keep only the first link */
+@media (max-width: 63.99rem) {
+  .menu a:not(:first-child) {
+    display: none;
+  }
+}

@@ -1,104 +1,85 @@
-:root {
+/* Scan only src/, not the mockup or the docs */
+@import "tailwindcss" source("..");
+
+@theme {
   /* Brand manual */
-  --night: #051023;
-  --blue: #4f99ff;
-  --deep: #002c79;
-  --cobalt: #0049bb;
-  --cream: #f7f4ed;
-  --white: #fff;
+  --color-*: initial;
+  --color-night: #051023;
+  --color-blue: #4f99ff;
+  --color-deep: #002c79;
+  --color-cobalt: #0049bb;
+  --color-cream: #f7f4ed;
+  --color-white: #fff;
 
   /* Derived in the mockup */
-  --muted: #46536a;
-  --muted-on-night: #c3cee0;
-  --muted-on-cobalt: #dbe8ff;
-  --line: #d9d6ce;
-  --line-night: #22324d;
+  --color-blue-hover: #7db3ff;
+  --color-muted: #46536a;
+  --color-muted-on-night: #c3cee0;
+  --color-muted-on-cobalt: #dbe8ff;
+  --color-line: #d9d6ce;
+  --color-line-night: #22324d;
+  --color-outline-night: #6f7d95;
 
-  --gutter: clamp(1.25rem, 5.5vw, 5rem);
-  --section-space: clamp(5rem, 10vw, 9rem);
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --breakpoint-*: initial;
+  --breakpoint-sm: 30rem;
+  --breakpoint-md: 44rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 84rem;
+
+  --container-page: 82rem;
+  --spacing-gutter: clamp(1.25rem, 5.5vw, 5rem);
+  --spacing-section: clamp(5rem, 10vw, 9rem);
+
+  --text-hero: clamp(2.75rem, 1.3rem + 5.4vw, 5.9rem);
+  --text-hero--line-height: 0.99;
+  --text-hero--letter-spacing: -0.04em;
+  --text-lead: clamp(1.0625rem, 1rem + 0.35vw, 1.3rem);
+  --text-lead--line-height: 1.45;
+
+  @keyframes arrive {
+    from {
+      opacity: 0;
+      transform: translateY(1rem) scale(0.94);
+      filter: blur(6px);
+    }
+  }
 }
 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
+/* Inline: these read variables set on the element, not on :root */
+@theme inline {
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --animate-arrive: arrive 0.7s cubic-bezier(0.16, 1, 0.3, 1)
+    var(--arrive-delay, 0s) backwards;
 }
 
-html {
-  scroll-behavior: smooth;
-  -webkit-text-size-adjust: 100%;
-}
-
-body {
-  margin: 0;
-  font:
-    400 1.0625rem/1.55 var(--font-inter),
-    system-ui,
-    sans-serif;
-  color: var(--night);
-  background: var(--white);
-  -webkit-font-smoothing: antialiased;
-}
-
-h1,
-h2,
-h3,
-h4,
-p,
-ul,
-ol,
-fieldset {
-  margin: 0;
-  padding: 0;
-}
-
-ul,
-ol {
-  list-style: none;
-}
-
-img {
-  height: auto;
-}
-
-h1,
-h2,
-h3 {
-  font-weight: 600;
-  text-wrap: balance;
-}
-
-a {
-  color: inherit;
-  text-underline-offset: 0.2em;
-}
-
-button,
-input {
-  font: inherit;
-  color: inherit;
-}
-
-::selection {
-  background: var(--blue);
-  color: var(--night);
-}
-
-:focus-visible {
-  outline: 3px solid var(--cobalt);
-  outline-offset: 3px;
-  border-radius: 4px;
-}
-
-@media (prefers-reduced-motion: reduce) {
+@layer base {
   html {
-    scroll-behavior: auto;
+    @apply motion-safe:scroll-smooth;
   }
 
-  *,
-  *::before,
-  *::after {
-    transition: none !important;
+  body {
+    @apply bg-white text-[1.0625rem]/[1.55] text-night antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-semibold text-balance;
+  }
+
+  a {
+    text-underline-offset: 0.2em;
+  }
+
+  ::selection {
+    @apply bg-blue text-night;
+  }
+
+  :focus-visible {
+    @apply rounded-sm outline-3 outline-offset-3 outline-cobalt;
+  }
+
+  .on-dark :focus-visible {
+    @apply outline-white;
   }
 }

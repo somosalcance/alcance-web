@@ -15,7 +15,7 @@
 - **Stack**:
   - **Next.js 16 (App Router) + React 19 + TypeScript estricto**.
   - **Exportación estática** (`output: "export"`), con `images.unoptimized` y `.nojekyll`.
-  - **CSS propio**: tokens en `:root` y CSS Modules por sección. Sin Tailwind ni librerías de componentes: el mockup ya es CSS y se porta tal cual.
+  - **Tailwind CSS 4**, con los tokens de la marca en `@theme` (`src/app/globals.css`). Sin CSS Modules ni librerías de componentes. Las medidas del mockup que no caen en la escala van como valores arbitrarios.
   - **GitHub Pages**, publicado con GitHub Actions.
 - **Fuentes de verdad**:
   - `mockup/mockup.html`: diseño, textos y comportamiento.
@@ -91,7 +91,7 @@ No asumir ninguna. Preguntar cuando la pieza la necesite.
 ## Estructura
 
 - `src/app/`: `layout.tsx`, `page.tsx`, `globals.css` (tokens y base), `sitemap.ts`, `robots.ts`, `not-found.tsx`.
-- `src/components/`: un componente por sección, con su `.module.css`.
+- `src/components/`: un componente por sección, con clases de Tailwind.
 - `src/content/`: textos, enlaces y datos de los servicios. Los usan la página y el JSON-LD.
 - `src/lib/`: funciones puras (URL absolutas, JSON-LD), con tests unitarios.
 - `public/`: imágenes, favicon y `.nojekyll`.
