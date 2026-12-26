@@ -27,12 +27,12 @@
 - **Diseño aprobado** el 2026-12-26.
 - **Alojamiento**: GitHub Pages.
 - **Sin dominio propio por ahora**: `basePath: "/alcance-web"`. `robots.txt` no tiene efecto porque no queda en la raíz del host. Para pasar a un dominio se cambian dos constantes de `src/lib/site.ts`.
+- **Dueña del repositorio**: la organización de GitHub `somosalcance`.
 
 ## Decisiones abiertas
 
 No asumir ninguna. Preguntar cuando la pieza la necesite.
 
-- **Cuenta de GitHub** dueña del repositorio. `SITE_ORIGIN` supone la organización `somosalcance`; si es otra, se cambia en `src/lib/site.ts`.
 - Los `[COMPLETAR: …]` del mockup.
 
 ## Fidelidad al mockup
