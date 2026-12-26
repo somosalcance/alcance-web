@@ -43,7 +43,7 @@ export function WebsiteDemo() {
           {websiteDemo.headline}
         </p>
         <a
-          className="relative z-1 inline-flex min-h-11 items-center rounded-full bg-[#8d1f4f] px-[1.2rem] py-2 text-[0.9375rem] font-semibold text-white hover:bg-[#6f143b]"
+          className="relative z-1 inline-flex min-h-11 items-center rounded-full bg-[#8d1f4f] px-[1.2rem] py-2 text-[0.9375rem] font-semibold text-white hover:bg-[#6f143b] focus-visible:outline-[#431229]"
           href={`#${bookingService.id}`}
         >
           {websiteDemo.action}

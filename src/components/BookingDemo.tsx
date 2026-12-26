@@ -7,7 +7,7 @@ import { bookingConfirmation, bookingDemo } from "@/content/demos";
 
 const radio = "peer absolute inset-0 size-full cursor-pointer opacity-0";
 const option =
-  "grid place-items-center rounded-[0.7rem] border font-medium tabular-nums transition-colors duration-150 peer-hover:border-cobalt peer-checked:border-cobalt peer-checked:bg-cobalt peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue motion-reduce:transition-none";
+  "grid place-items-center rounded-[0.7rem] border font-medium tabular-nums transition-colors duration-150 peer-hover:border-cobalt peer-checked:border-cobalt peer-checked:bg-cobalt peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-night motion-reduce:transition-none forced-colors:peer-checked:bg-[Highlight] forced-colors:peer-checked:text-[HighlightText] forced-colors:peer-checked:forced-color-adjust-none";
 
 /** Nothing here is sent or stored. */
 export function BookingDemo() {
