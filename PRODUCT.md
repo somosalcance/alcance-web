@@ -24,7 +24,8 @@ Alcance crea webs, turnos online y respuestas automáticas para consultorios odo
 - Instagram: https://ig.me/m/somosalcance.web
 - Respuestas automáticas: en Instagram. Turnos: en la cuenta del consultorio.
 - No se publican, por decisión de Álvaro: precios, plazos, soporte, dominio y alojamiento, integraciones y foto.
-- Alcance exacto de cada servicio: borrador, pendiente de confirmación del cliente.
+- Servicios confirmados por Álvaro el 2026-12-26: web, turnos online y respuestas automáticas, con todo lo que la página dice que incluyen.
+- La IA de las respuestas automáticas elige entre textos aprobados por el consultorio. No redacta respuestas propias.
 
 ## Brand Commitments
 
