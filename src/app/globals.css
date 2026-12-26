@@ -1,0 +1,104 @@
+:root {
+  /* Brand manual */
+  --night: #051023;
+  --blue: #4f99ff;
+  --deep: #002c79;
+  --cobalt: #0049bb;
+  --cream: #f7f4ed;
+  --white: #fff;
+
+  /* Derived in the mockup */
+  --muted: #46536a;
+  --muted-on-night: #c3cee0;
+  --muted-on-cobalt: #dbe8ff;
+  --line: #d9d6ce;
+  --line-night: #22324d;
+
+  --gutter: clamp(1.25rem, 5.5vw, 5rem);
+  --section-space: clamp(5rem, 10vw, 9rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font:
+    400 1.0625rem/1.55 var(--font-inter),
+    system-ui,
+    sans-serif;
+  color: var(--night);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img {
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+::selection {
+  background: var(--blue);
+  color: var(--night);
+}
+
+:focus-visible {
+  outline: 3px solid var(--cobalt);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
