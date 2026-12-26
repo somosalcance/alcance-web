@@ -1,3 +1,9 @@
+export const site = {
+  name: "Alcance",
+  title:
+    "Alcance: webs, turnos online y respuestas automáticas para consultorios odontológicos de Salta",
+};
+
 export const links = {
   assessment: {
     href: "https://agcondori95.github.io/alcance-autoevaluacion/",
@@ -8,6 +14,8 @@ export const links = {
     label: "Escribir por Instagram",
   },
 };
+
+export const instagramProfile = "https://www.instagram.com/somosalcance.web/";
 
 export const header = {
   skipLink: "Ir al contenido",
@@ -123,4 +131,10 @@ export const closing = {
 export const footer = {
   text: "Alcance. Salta, Argentina.",
   instagram: "Instagram: @somosalcance.web",
+};
+
+export const notFound = {
+  title: "Esta página no existe",
+  text: "Puede que el enlace esté mal escrito o que la página ya no esté.",
+  action: "Ir al inicio",
 };

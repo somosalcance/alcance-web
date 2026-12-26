@@ -5,6 +5,8 @@ import { Inter } from "next/font/google";
 
 import "./globals.css";
 
+import { SITE_ORIGIN } from "@/lib/site";
+
 const inter = Inter({
   subsets: ["latin"],
   axes: ["opsz"],
@@ -13,8 +15,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title:
-    "Alcance: webs, turnos online y respuestas automáticas para consultorios odontológicos de Salta",
+  metadataBase: new URL(SITE_ORIGIN),
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
