@@ -1,6 +1,7 @@
 import Image from "next/image";
 
 import { Actions } from "@/components/Actions";
+import { Icon } from "@/components/Icon";
 import { hero } from "@/content/page";
 import { assetPath } from "@/lib/site";
 
@@ -44,13 +45,9 @@ export function Hero() {
           <p
             className={`${bubble} bottom-[7.4rem] left-5 border border-blue bg-night [--arrive-delay:2.1s] lg:bottom-[6.2rem] lg:left-52`}
           >
-            <svg
-              className="size-[1.25em] flex-none fill-none stroke-current stroke-[1.75] text-blue [stroke-linecap:round] [stroke-linejoin:round]"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
+            <Icon className="text-blue">
               <path d="m5 12.5 4.5 4.5L19 7.5" />
-            </svg>
+            </Icon>
             {hero.chat.confirmation}
           </p>
           <p className="absolute bottom-4 left-5 text-[0.9375rem]/[1.3] text-muted-on-night lg:bottom-[-0.6rem] lg:left-52">
